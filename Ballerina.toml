@@ -1,0 +1,15 @@
+[package]
+org = "ww"
+name = "auth_backend"
+version = "0.1.0"
+distribution = "2201.10.0"
+
+[build-options]
+observabilityIncluded = true
+
+[platform]
+target = "java8"
+
+[platform.libraries]
+module = "auth_backend"
+path = "./libs/mongodb-driver-sync-5.0.0.jar"
